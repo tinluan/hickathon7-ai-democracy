@@ -58,10 +58,8 @@ We estimate continuous speech-level **valence** (`valence_chunks_weighted_mean`)
 
 ---
 
-## Compliance, Credits & Ethical Safeguards
+## Compliance & Ethical Safeguards
 
 - **Rule Compliance (Art. 7, 7 bis, 7 ter):** Only organizer-provided data and companion columns are used. Every tokenizer, embedding space, and Transformer encoder is trained from scratch on the contest speeches without pretrained weights, external lexicons, scraping, paid APIs, or AutoML.
-- **Methodological Disclosures & Credits:**
-  - The lexicon-blind student and empirical-Bayes shrinkage formulation builds on the approach published by `Guillaume-Bsst/Hi-ckathon`.
-  - Leaderboard dispersion calibration probes and Arousal Step H's covariance-solved ridge weights are documented in full in [`deliverables/scientific_paper_hi7_group23.pdf`](./deliverables/scientific_paper_hi7_group23.pdf) (§IV.2).
+- **Methodological Disclosure:** Leaderboard dispersion calibration probes and Arousal Step H's covariance-solved ridge weights are documented in full in [`deliverables/scientific_paper_hi7_group23.pdf`](./deliverables/scientific_paper_hi7_group23.pdf) (§IV.2).
 - **Ethical Safeguard (Art. 7 bis iv):** All outputs are strictly experimental and pedagogical. Models and analyses operate at aggregate institutional and thematic levels and must never be used to profile, rank, or attribute intentions or opinions to named individuals.
