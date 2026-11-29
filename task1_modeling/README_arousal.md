@@ -35,4 +35,3 @@ Everything is in one notebook, **`HICKATHON_AROUSAL_054_FINAL.ipynb`**. It rebui
   - The target's spread was measured with one probe submission.
 - **Credits:**
   - Steps D–F and A reproduce the Kaggle notebooks `arousal_0_tokenizer_mlm`, `arousal_1_mil_v1_persource_cues` and `arousal_2_mil_v2_blend`.
-  - Step C follows the lexicon-blind student + shrinkage approach published by another team (github.com/Guillaume-Bsst/Hi-ckathon), reimplemented from its description.
