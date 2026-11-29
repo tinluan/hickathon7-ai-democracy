@@ -1,0 +1,16 @@
+# Core dependencies for Group 23 Valence & Arousal pipelines
+# (Reference environment versions tested on Arousal: numpy 2.5.5, pandas 3.1.1,
+#  scipy 1.18.1, scikit-learn 1.9.1, xgboost 3.4.1, joblib 1.6.0, torch 2.15.0,
+#  tokenizers 0.23.3)
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+joblib
+torch
+tokenizers
+gensim
+openpyxl
+polars
+pyarrow
