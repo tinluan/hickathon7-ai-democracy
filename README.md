@@ -34,6 +34,7 @@ We estimate continuous speech-level **valence** (`valence_chunks_weighted_mean`)
 │   └── README_arousal.md                           # Step-by-step documentation of the Arousal pipeline
 └── deliverables/
     ├── scientific_paper_hi7_group23.pdf            # 2-page Scientific Paper (Sections I, III, IV)
+    ├── WhiteBookTask2.pdf                          # 1-page White Book (Section II: Societal Impact & Use Case)
     └── sub_final_hi7_group23.csv                   # Final combined test predictions (372,812 rows)
 ```
 
